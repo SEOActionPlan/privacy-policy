@@ -1,0 +1,11 @@
+Privacy Policy – Time Zone Converter on Hover
+
+This extension does not collect, store, transmit or sell any personal data.
+
+• Page content: the extension reads text on pages you visit only to find times, entirely on your device. Nothing is recorded or sent anywhere.
+• Settings: your preferences are saved with Chrome's built-in storage (chrome.storage.sync), which Chrome may sync to your own Google account. The developer has no access to them.
+• Network: the extension makes no network requests. If you choose "Add to calendar", your browser opens Google Calendar or Outlook with the event details you chose to add. That service's own privacy policy applies.
+• No analytics, tracking, ads or third-party code.
+
+Contact: <your support email or GitHub Issues link>
+Last updated: December 7, 2026
